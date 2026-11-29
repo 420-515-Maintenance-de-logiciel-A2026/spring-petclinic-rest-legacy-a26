@@ -123,9 +123,9 @@ jobs:
 
       - name: Déployer la nouvelle image avec Helm
         run: |
-          helm upgrade install petclinic ./petclinic \
+          helm upgrade --install petclinic ./petclinic \
             --set image.tag=${{ github.sha }} \
-            --atomic
+            --rollback-on-failure
 
       - name: Confirmer que le rollout a réussi
         run: kubectl rollout status deployment/petclinic
