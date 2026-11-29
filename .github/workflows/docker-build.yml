@@ -119,7 +119,7 @@ jobs:
           cluster-name: aks-sam
 
       - name: Se placer dans le bon namespace
-        run: kubectl config set-context --current --namespace=ns-sfostine
+        run: kubectl config set-context --current --namespace=ns-sam
 
       - name: Déployer la nouvelle image avec Helm
         run: |
