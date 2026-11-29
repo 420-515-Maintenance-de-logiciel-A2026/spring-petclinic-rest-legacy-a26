@@ -123,7 +123,7 @@ jobs:
 
       - name: Déployer la nouvelle image avec Helm
         run: |
-          helm upgrade petclinic ./petclinic \
+          helm upgrade install petclinic ./petclinic \
             --set image.tag=${{ github.sha }} \
             --atomic
 
