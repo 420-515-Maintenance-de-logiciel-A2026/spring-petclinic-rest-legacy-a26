@@ -1,10 +1,10 @@
 image:
   repository: ghcr.io/sfostine/petclinic-rest
-  tag: "1.0"
-replicaCount: 1
+  tag: 69472031030407ce6e76a0387d5f4c980ac6d4c4
+replicaCount: 2
 service:
   type: LoadBalancer
   port: 9966
 ingress:
-  enabled: true
   className: nginx
+  host: petclinic-sam.canadacentral.cloudapp.azure.com

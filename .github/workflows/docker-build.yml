@@ -115,8 +115,8 @@ jobs:
       - name: Viser le cluster AKS de l'équipe
         uses: azure/aks-set-context@v4
         with:
-          resource-group: rg-sfostine
-          cluster-name: aks-sfostine
+          resource-group: rg-sam
+          cluster-name: aks-sam
 
       - name: Se placer dans le bon namespace
         run: kubectl config set-context --current --namespace=ns-sfostine
